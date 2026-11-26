@@ -18,6 +18,8 @@ src/auth.ts:12:20  error  no-sensitive-key  The credential field "password" is w
 
 Every finding says what is wrong and shows how to fix it. leaklint never prints the leaked value itself.
 
+New here? Read [the story of a noodle startup whose logs knew too much](docs/story.md). It's a five-minute walkthrough with screenshots.
+
 ## Quick start
 
 ```bash
